@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ff6b4a">
 <title>Colônia de Férias Pronta: 10 dias de programação montados, do primeiro ao último dia</title>
-<meta name="description" content="Cronograma de 10 dias, fichas de atividade passo a passo, +300 dinâmicas separadas por idade e kits de gincana, dias temáticos e dias de chuva. Imprima e aplique. Acesso imediato e 7 dias de garantia.">
+<meta name="description" content="Cronograma de 10 dias, fichas de atividade passo a passo e, no plano completo, +300 dinâmicas por idade e kits de gincana, dias temáticos e dias de chuva. Imprima e aplique. Acesso imediato e 7 dias de garantia.">
 <meta property="og:title" content="Colônia de Férias Pronta: 10 dias montados para você só aplicar">
 <meta property="og:description" content="Cronograma, fichas passo a passo e +300 dinâmicas por idade. Acesso imediato a partir de R$ 10.">
 <meta property="og:type" content="website">
@@ -243,6 +243,16 @@ footer a{color:var(--muted);margin:0 10px}
   .sticky{display:block}
   .sticker.s2{left:-6px}
 }
+
+/* Veja por dentro */
+.inside{overflow:hidden}
+.inside .rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 4px 18px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.inside figure{flex:0 0 min(72%,300px);margin:0;scroll-snap-align:center}
+.inside figure img{width:100%;height:auto;display:block;border-radius:12px;box-shadow:0 10px 28px rgba(29,42,58,.16);background:#fff}
+.inside figcaption{font-weight:800;font-size:.92rem;margin-top:10px;text-align:center}
+.inside figcaption small{display:block;font-weight:600;color:var(--muted);font-size:.8rem}
+.inside .hint{text-align:center;color:var(--muted);font-size:.85rem;margin-top:4px}
+@media(min-width:900px){.inside .rail{justify-content:center;flex-wrap:wrap;overflow:visible}.inside figure{flex:0 0 280px}.inside .hint{display:none}}
 </style>
 </head>
 <body>
@@ -255,7 +265,7 @@ footer a{color:var(--muted);margin:0 10px}
     <div>
       <div class="pill">🎯 Para quem organiza colônia de férias</div>
       <h1><span class="pre">Ficou responsável pela colônia e não sabe por onde começar?</span>Receba a sua colônia de férias <span class="hl">pronta</span>, do 1º ao 10º dia.</h1>
-      <p class="lead">Cronograma fechado, ficha de cada atividade com passo a passo e lista de materiais, e <b>+300 dinâmicas separadas por idade</b>. Você imprime e aplica. Sem improviso e sem passar a noite no Pinterest.</p>
+      <p class="lead">Cronograma fechado, ficha de cada atividade com passo a passo e lista de materiais, e, no plano completo, <b>+300 dinâmicas separadas por idade</b>. Você imprime e aplica. Sem improviso e sem passar a noite no Pinterest.</p>
       <ul class="checks">
         <li>10 dias de programação montada, manhã e tarde</li>
         <li>Funciona com crianças de 3 a 12 anos, no mesmo grupo</li>
@@ -351,12 +361,13 @@ footer a{color:var(--muted);margin:0 10px}
     <div class="dayline rv">
       <h3>Exemplo de roteiro: Dia 1</h3>
       <ol>
-        <li><time>8h00</time><div><span>Acolhida e crachás</span><small>Cada criança monta o próprio crachá enquanto a turma chega.</small></div></li>
-        <li><time>8h40</time><div><span>Dinâmica do nome com bola</span><small>Quebra o gelo em 15 minutos, mesmo com quem não se conhece.</small></div></li>
-        <li><time>9h20</time><div><span>Divisão das equipes e grito de guerra</span><small>As equipes que vão competir até o Dia 10.</small></div></li>
-        <li><time>10h00</time><div><span>Lanche</span><small>Pausa com música e brincadeira calma.</small></div></li>
-        <li><time>10h30</time><div><span>Gincana de Abertura</span><small>5 provas por equipe, com placar para imprimir.</small></div></li>
-        <li><time>11h40</time><div><span>Roda de conversa e encerramento</span><small>Anúncio do tema de amanhã para criar expectativa.</small></div></li>
+        <li><time>8h00</time><div><span>Acolhida e crachás</span><small>Chamada e brincadeira livre enquanto a turma chega.</small></div></li>
+        <li><time>8h30</time><div><span>Roda de abertura</span><small>Bom dia, combinados da colônia e alongamento divertido.</small></div></li>
+        <li><time>9h00</time><div><span>Dinâmica dos Crachás e Grito de Guerra</span><small>Quebra-gelo com bola e formação das 4 equipes que competem até o Dia 10.</small></div></li>
+        <li><time>10h00</time><div><span>Lanche e hidratação</span><small>Mãos lavadas, água e protetor solar.</small></div></li>
+        <li><time>10h30</time><div><span>Dinâmica extra da biblioteca</span><small>Para fechar a manhã com energia.</small></div></li>
+        <li><time>13h30</time><div><span>Gincana de Abertura</span><small>Provas por equipe, com placar para imprimir.</small></div></li>
+        <li><time>16h30</time><div><span>Encerramento</span><small>Pontos do dia e anúncio do tema de amanhã.</small></div></li>
       </ol>
     </div>
   </div>
@@ -368,7 +379,7 @@ footer a{color:var(--muted);margin:0 10px}
     <span class="eyebrow sun">Como funciona</span>
     <h2 class="rv">Da compra à colônia rodando em <span class="c-coral">3 passos</span></h2>
     <div class="steps" style="text-align:left">
-      <div class="step rv"><h3>Receba no e-mail</h3><p>Logo após o pagamento você recebe o acesso a todos os arquivos em PDF.</p></div>
+      <div class="step rv"><h3>Receba no e-mail</h3><p>Logo após o pagamento você recebe o link para baixar todos os arquivos, em PDF e nos modelos editáveis.</p></div>
       <div class="step rv"><h3>Imprima o que vai usar</h3><p>Cronograma, fichas do dia e lista de materiais. Dá para entregar uma cópia para cada monitor.</p></div>
       <div class="step rv"><h3>Aplique e acompanhe</h3><p>Siga o roteiro do dia. Se chover, troque pelo plano B. Se sobrar tempo, puxe uma dinâmica extra da biblioteca.</p></div>
     </div>
@@ -402,7 +413,7 @@ footer a{color:var(--muted);margin:0 10px}
       <div class="rv">
         <span class="num">Entregável 2</span>
         <h3>Fichas de atividade com passo a passo</h3>
-        <p>Cada atividade do cronograma vem numa ficha ilustrada, pronta para entregar ao monitor. Ninguém precisa adivinhar como aplicar.</p>
+        <p>Cada uma das 20 atividades do cronograma vem numa ficha própria, pronta para entregar ao monitor. Ninguém precisa adivinhar como aplicar.</p>
         <ul>
           <li>Objetivo, idade, duração e tamanho do grupo</li>
           <li>Lista de materiais simples e baratos</li>
@@ -432,15 +443,33 @@ footer a{color:var(--muted);margin:0 10px}
     <span class="eyebrow coral">Só no plano completo</span>
     <h2 class="rv">E ainda leva <span class="c-coral">4 kits bônus</span></h2>
     <div class="bonus" style="text-align:left">
-      <div class="b rv"><img loading="lazy" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3LoeWR58TbxEi3z2Wq9oiKIcI8V/583bd36a-8a6b-4efa-8ebd-2d77257a5d5c.jpg" width="900" height="900" alt="Bônus Dias Temáticos Prontos"><div class="t"><span class="tag">BÔNUS 1</span><h3>Dias Temáticos Prontos</h3><p>Natal, Ano Novo, Carnaval, Dia do Pijama, Dia do Pirata e mais. Decoração, roteiro e atividades.</p></div></div>
-      <div class="b rv"><img loading="lazy" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3LoeWR58TbxEi3z2Wq9oiKIcI8V/64c78194-e46d-4807-bcdc-3911e9e48bff.jpg" width="900" height="900" alt="Bônus Plano B Dias de Chuva"><div class="t"><span class="tag">BÔNUS 2</span><h3>Plano B: Dias de Chuva</h3><p>Atividades para espaço interno que seguram a turma sem tela e sem bagunça.</p></div></div>
-      <div class="b rv"><img loading="lazy" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3LoeWR58TbxEi3z2Wq9oiKIcI8V/842ee1a9-c5e0-4de3-b891-2bd9e9ba50fa.jpg" width="900" height="900" alt="Bônus Kit de Gincanas e Provas"><div class="t"><span class="tag">BÔNUS 3</span><h3>Kit de Gincanas e Provas</h3><p>Provas por equipe, placar para imprimir e o roteiro da Grande Gincana de encerramento.</p></div></div>
-      <div class="b rv"><img loading="lazy" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3LoeWR58TbxEi3z2Wq9oiKIcI8V/2f317448-c397-4b02-8c3a-7ed7886e8a2e.jpg" width="900" height="900" alt="Bônus certificados, crachás e convites editáveis"><div class="t"><span class="tag">BÔNUS 4</span><h3>Certificados, crachás e convites</h3><p>Modelos editáveis para deixar a colônia com cara profissional e encantar os pais.</p></div></div>
+      <div class="b rv"><img loading="lazy" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3LoeWR58TbxEi3z2Wq9oiKIcI8V/583bd36a-8a6b-4efa-8ebd-2d77257a5d5c.jpg" width="900" height="900" alt="Bônus Dias Temáticos Prontos"><div class="t"><span class="tag">BÔNUS 1</span><h3>Dias Temáticos Prontos</h3><p>8 temas: Natal, Réveillon, Carnaval, Pirata, Super-Heróis, Luau, Circo e Pijama. Decoração, roteiro, atividades e lanche.</p></div></div>
+      <div class="b rv"><img loading="lazy" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3LoeWR58TbxEi3z2Wq9oiKIcI8V/64c78194-e46d-4807-bcdc-3911e9e48bff.jpg" width="900" height="900" alt="Bônus Plano B Dias de Chuva"><div class="t"><span class="tag">BÔNUS 2</span><h3>Plano B: Dias de Chuva</h3><p>2 dias completos dentro de casa e 24 atividades para espaço interno, que seguram a turma sem tela e sem bagunça.</p></div></div>
+      <div class="b rv"><img loading="lazy" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3LoeWR58TbxEi3z2Wq9oiKIcI8V/842ee1a9-c5e0-4de3-b891-2bd9e9ba50fa.jpg" width="900" height="900" alt="Bônus Kit de Gincanas e Provas"><div class="t"><span class="tag">BÔNUS 3</span><h3>Kit de Gincanas e Provas</h3><p>30 provas por equipe, placar para imprimir e o roteiro da Grande Gincana de encerramento.</p></div></div>
+      <div class="b rv"><img loading="lazy" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3LoeWR58TbxEi3z2Wq9oiKIcI8V/2f317448-c397-4b02-8c3a-7ed7886e8a2e.jpg" width="900" height="900" alt="Bônus certificados, crachás e convites editáveis"><div class="t"><span class="tag">BÔNUS 4</span><h3>Certificados, crachás e convites</h3><p>Para imprimir ou editar no PowerPoint e no Google Slides. Deixam a colônia com cara profissional e encantam os pais.</p></div></div>
     </div>
   </div>
 </section>
 
 <!-- PARA QUEM -->
+<section class="inside" style="background:#fff">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Veja por dentro</span>
+      <h2 class="rv">Páginas reais do material que você vai receber</h2>
+    </div>
+    <div class="rail">
+      <figure><img loading="lazy" src="assets/img/por-dentro/cronograma.jpg" width="800" height="1133" alt="Página do material: Cronograma de 10 dias"><figcaption>Cronograma de 10 dias<small>Guia e Cronograma</small></figcaption></figure>
+      <figure><img loading="lazy" src="assets/img/por-dentro/ficha.jpg" width="800" height="1133" alt="Página do material: Ficha de atividade"><figcaption>Ficha de atividade<small>20 fichas com passo a passo</small></figcaption></figure>
+      <figure><img loading="lazy" src="assets/img/por-dentro/biblioteca.jpg" width="800" height="1133" alt="Página do material: Biblioteca de dinâmicas"><figcaption>Biblioteca de dinâmicas<small>318 dinâmicas · plano completo</small></figcaption></figure>
+      <figure><img loading="lazy" src="assets/img/por-dentro/tematico.jpg" width="800" height="1133" alt="Página do material: Dia temático: Natal"><figcaption>Dia temático: Natal<small>Bônus 1 · plano completo</small></figcaption></figure>
+      <figure><img loading="lazy" src="assets/img/por-dentro/placar.jpg" width="800" height="1133" alt="Página do material: Placar para imprimir"><figcaption>Placar para imprimir<small>Bônus 3 · plano completo</small></figcaption></figure>
+      <figure><img loading="lazy" src="assets/img/por-dentro/certificado.jpg" width="800" height="1133" alt="Página do material: Certificado"><figcaption>Certificado<small>Bônus 4 · plano completo</small></figcaption></figure>
+    </div>
+    <p class="hint">Arraste para o lado para ver mais páginas →</p>
+  </div>
+</section>
+
 <section>
   <div class="wrap narrow center">
     <span class="eyebrow">Para quem é</span>
@@ -469,8 +498,9 @@ footer a{color:var(--muted);margin:0 10px}
         <p class="sub">Para começar a colônia já na segunda</p>
         <ul>
           <li>Cronograma da Colônia: 10 dias</li>
-          <li>Fichas das atividades do cronograma</li>
+          <li>20 fichas das atividades do cronograma</li>
           <li>Lista de materiais por dia</li>
+          <li>Cronograma editável (planilha)</li>
           <li class="off">Biblioteca +300 dinâmicas por idade</li>
           <li class="off">4 kits bônus</li>
         </ul>
@@ -483,15 +513,16 @@ footer a{color:var(--muted);margin:0 10px}
         <p class="sub">A colônia inteira, com plano B e bônus</p>
         <ul>
           <li>Cronograma da Colônia: 10 dias</li>
-          <li>Fichas de atividade com passo a passo</li>
+          <li>20 fichas de atividade com passo a passo</li>
           <li>Lista de materiais por dia</li>
-          <li><b>Biblioteca +300 dinâmicas por idade</b></li>
-          <li>Bônus 1: Dias Temáticos Prontos</li>
+          <li>Cronograma editável (planilha)</li>
+          <li><b>Biblioteca com 318 dinâmicas por idade</b></li>
+          <li>Bônus 1: 8 Dias Temáticos Prontos</li>
           <li>Bônus 2: Plano B Dias de Chuva</li>
-          <li>Bônus 3: Kit de Gincanas e Provas</li>
-          <li>Bônus 4: Certificados, crachás e convites</li>
+          <li>Bônus 3: Kit de Gincanas com 30 provas</li>
+          <li>Bônus 4: Certificados, crachás e convites editáveis</li>
         </ul>
-        <div class="price"><div class="big"><small>R$</small>27</div><span class="note">pagamento único, em até 3x no cartão</span><span class="day">≈ R$ 2,70 por dia de colônia</span></div>
+        <div class="price"><div class="big"><small>R$</small>27</div><span class="note">pagamento único, em até 3x no cartão</span><span class="day">≈ R$ 2,70 por dia de colônia</span><span class="note" style="display:block;margin-top:6px"><b>Só R$ 17 a mais</b> que o Básico, com a biblioteca e os 4 bônus</span></div>
         <a class="btn" data-checkout href="https://ggcheckout.app/checkout/v5/COLE-AQUI-O-LINK-DO-COMPLETO">Quero o Completo <span aria-hidden="true">→</span></a>
         <div class="pay"><span>💳 Cartão</span><span>⚡ Pix</span><span>🔒 Compra segura</span></div>
       </div>
@@ -517,7 +548,7 @@ footer a{color:var(--muted);margin:0 10px}
   <div class="wrap narrow">
     <div class="center"><span class="eyebrow">Dúvidas</span><h2 class="rv">Perguntas frequentes</h2></div>
     <div class="faq">
-      <details><summary>Como recebo o material?</summary><p>Logo após a confirmação do pagamento você recebe no seu e-mail o acesso a todos os arquivos em PDF. No Pix a liberação é na hora.</p></details>
+      <details><summary>Como recebo o material?</summary><p>Logo após a confirmação do pagamento você recebe no seu e-mail o link da sua página de acesso, com todos os arquivos para baixar (PDF, planilha e modelos editáveis). No Pix a liberação é na hora.</p></details>
       <details><summary>Nunca organizei uma colônia. Consigo aplicar?</summary><p>Sim. O cronograma diz o que fazer em cada período e cada ficha traz o passo a passo, o material e uma dica para o monitor. É só escolher e fazer.</p></details>
       <details><summary>Serve para crianças de idades diferentes no mesmo grupo?</summary><p>Serve. As dinâmicas são marcadas por faixa etária (3 a 5, 6 a 8 e 9 a 12 anos) e muitas fichas trazem como adaptar para os menores e para os maiores.</p></details>
       <details><summary>Preciso comprar material caro?</summary><p>Não. As atividades usam itens simples como cone, bexiga, papel, fita, tinta, garrafa PET e água. Cada dia tem a lista do que separar.</p></details>
@@ -531,7 +562,7 @@ footer a{color:var(--muted);margin:0 10px}
 <!-- FINAL -->
 <section class="final">
   <div class="wrap narrow">
-    <h2 class="rv">As férias já começaram. A sua colônia pode estar pronta hoje.</h2>
+    <h2 class="rv">As férias estão chegando. A sua colônia pode estar pronta hoje.</h2>
     <p>Pare de improvisar. Abra o cronograma, imprima as fichas e veja a criançada pedir para voltar amanhã.</p>
     <a class="btn" href="#oferta">Quero minha colônia pronta <span aria-hidden="true">→</span></a>
   </div>
