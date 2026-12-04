@@ -197,6 +197,23 @@ section{padding-block:76px}
 footer{padding:34px 20px 110px;text-align:center;color:var(--muted);font-size:.85rem}
 footer a{color:var(--muted);margin:0 10px}
 
+
+/* 10 dias */
+.days{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:34px;text-align:left}
+.day{background:#fff;border-radius:18px;padding:16px;box-shadow:var(--shadow);border-top:6px solid var(--c,var(--sea))}
+.day b{display:block;font-family:"Baloo 2",sans-serif;font-size:.85rem;color:var(--muted);letter-spacing:.04em;text-transform:uppercase}
+.day h3{font-size:1.08rem;margin:2px 0 8px}
+.day p{font-size:.86rem;color:var(--muted);line-height:1.45}
+.dayline{max-width:760px;margin:44px auto 0;background:#fff;border-radius:24px;box-shadow:var(--shadow);padding:26px 26px 18px;text-align:left}
+.dayline h3{font-size:1.35rem;margin-bottom:14px}
+.dayline ol{list-style:none;margin:0;padding:0}
+.dayline li{display:grid;grid-template-columns:62px 1fr;gap:14px;padding:11px 0;border-top:1px dashed var(--line)}
+.dayline li:first-child{border-top:0}
+.dayline time{font-family:"Baloo 2",sans-serif;font-weight:800;color:var(--coral);font-size:1.05rem;white-space:nowrap}
+.dayline span{font-weight:700}
+.dayline small{display:block;color:var(--muted);font-weight:600;font-size:.88rem}
+@media (max-width:900px){.days{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
 /* CTA fixo no celular */
 .sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;display:none;transform:translateY(140%);transition:transform .3s}
 .sticky.show{transform:none}
@@ -318,8 +335,29 @@ footer a{color:var(--muted);margin:0 10px}
     <span class="eyebrow sun">O resultado</span>
     <h2 class="rv narrow" style="margin-inline:auto">Criança envolvida o dia inteiro. <span class="c-coral">E você no controle.</span></h2>
     <div class="gallery">
-      <figure class="rv"><img loading="lazy" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3LoeWR58TbxEi3z2Wq9oiKIcI8V/e41d8c12-e883-4c79-bb0b-509a7f495f95.jpg" width="1400" height="930" alt="Crianças em circuito com bambolês e cones na colônia de férias"><figcaption>🏃 Dia 4: Circuito dos Exploradores</figcaption></figure>
+      <figure class="rv"><img loading="lazy" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3LoeWR58TbxEi3z2Wq9oiKIcI8V/e41d8c12-e883-4c79-bb0b-509a7f495f95.jpg" width="1400" height="930" alt="Crianças em circuito com bambolês e cones na colônia de férias"><figcaption>🏃 Dia 8: Circuito de Aventuras</figcaption></figure>
       <figure class="rv"><img loading="lazy" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3LoeWR58TbxEi3z2Wq9oiKIcI8V/cb8ff8a7-4768-4a53-8eb8-974ef7a4017b.jpg" width="1400" height="930" alt="Crianças pintando pratos de papel em oficina criativa"><figcaption>🎨 Dia 2: Oficina de Artes</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 10 DIAS -->
+<section style="background:var(--sea-soft)">
+  <div class="wrap center">
+    <span class="eyebrow">Espie o cronograma</span>
+    <h2 class="rv">Veja como ficam os seus <span class="c-sea">10 dias de colônia</span></h2>
+    <p class="lead">Cada dia tem um tema que as crianças esperam, misturando agito, calma e criatividade.</p>
+    <div class="days"><div class="day rv" style="--c:var(--sea)"><b>Dia 1</b><h3>Gincana de Abertura</h3><p>Integração, crachás e divisão das equipes.</p></div><div class="day rv" style="--c:var(--coral)"><b>Dia 2</b><h3>Oficina de Artes</h3><p>Pratos de papel, máscaras e pintura livre.</p></div><div class="day rv" style="--c:var(--sun)"><b>Dia 3</b><h3>Oficina Culinária</h3><p>Receitas sem fogo e, à tarde, guerra de balão de água.</p></div><div class="day rv" style="--c:var(--sea)"><b>Dia 4</b><h3>Torneio Esportivo</h3><p>Jogos em equipe, revezamento e placar.</p></div><div class="day rv" style="--c:var(--coral)"><b>Dia 5</b><h3>Dia da Natureza</h3><p>Caça ao tesouro e brincadeiras ao ar livre.</p></div><div class="day rv" style="--c:var(--sun)"><b>Dia 6</b><h3>Oficina de Ciências</h3><p>Experiências seguras com vulcão e cores.</p></div><div class="day rv" style="--c:var(--sea)"><b>Dia 7</b><h3>Dia do Cinema e do Pijama</h3><p>Sessão com pipoca e jogos calmos.</p></div><div class="day rv" style="--c:var(--coral)"><b>Dia 8</b><h3>Circuito de Aventuras</h3><p>Bambolês, cones e desafios de equipe.</p></div><div class="day rv" style="--c:var(--sun)"><b>Dia 9</b><h3>Dia da Sustentabilidade</h3><p>Reciclagem criativa e brinquedos com sucata.</p></div><div class="day rv" style="--c:var(--sea)"><b>Dia 10</b><h3>Grande Final</h3><p>Grande gincana, certificados e festa de encerramento.</p></div></div>
+    <div class="dayline rv">
+      <h3>Exemplo de roteiro: Dia 1</h3>
+      <ol>
+        <li><time>8h00</time><div><span>Acolhida e crachás</span><small>Cada criança monta o próprio crachá enquanto a turma chega.</small></div></li>
+        <li><time>8h40</time><div><span>Dinâmica do nome com bola</span><small>Quebra o gelo em 15 minutos, mesmo com quem não se conhece.</small></div></li>
+        <li><time>9h20</time><div><span>Divisão das equipes e grito de guerra</span><small>As equipes que vão competir até o Dia 10.</small></div></li>
+        <li><time>10h00</time><div><span>Lanche</span><small>Pausa com música e brincadeira calma.</small></div></li>
+        <li><time>10h30</time><div><span>Gincana de Abertura</span><small>5 provas por equipe, com placar para imprimir.</small></div></li>
+        <li><time>11h40</time><div><span>Roda de conversa e encerramento</span><small>Anúncio do tema de amanhã para criar expectativa.</small></div></li>
+      </ol>
     </div>
   </div>
 </section>
