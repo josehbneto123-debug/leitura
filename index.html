@@ -236,7 +236,10 @@ footer a{color:var(--muted);margin:0 10px}
   .hero .lead{margin-inline:auto}
   .checks{max-width:460px;margin-inline:auto;text-align:left}
   .hero-cta{align-items:center}.hero-cta .trust{justify-content:center}
-  .hero-img{max-width:440px;margin:10px auto 0;order:-1}
+  .hero-grid{gap:0}
+  .hero-grid>div:first-child{display:contents}
+  .hero .pill{order:1;justify-self:center}.hero h1{order:2}.hero-img{order:3;max-width:300px;width:100%;margin:26px auto 30px}
+  .hero .lead{order:4}.hero .checks{order:5}.hero-cta{order:6}
   .bonus{grid-template-columns:repeat(2,1fr)}
 }
 @media (max-width:760px){
@@ -386,6 +389,25 @@ footer a{color:var(--muted);margin:0 10px}
   </div>
 </section>
 
+<!-- POR DENTRO -->
+<section class="inside" style="background:#fff">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Veja por dentro</span>
+      <h2 class="rv">Páginas reais do material que você vai receber</h2>
+    </div>
+    <div class="rail">
+      <figure><img loading="lazy" src="assets/img/por-dentro/cronograma.jpg" width="800" height="1133" alt="Página do material: Cronograma de 10 dias"><figcaption>Cronograma de 10 dias<small>Guia e Cronograma</small></figcaption></figure>
+      <figure><img loading="lazy" src="assets/img/por-dentro/ficha.jpg" width="800" height="1133" alt="Página do material: Ficha de atividade"><figcaption>Ficha de atividade<small>20 fichas com passo a passo</small></figcaption></figure>
+      <figure><img loading="lazy" src="assets/img/por-dentro/biblioteca.jpg" width="800" height="1133" alt="Página do material: Biblioteca de dinâmicas"><figcaption>Biblioteca de dinâmicas<small>318 dinâmicas · plano completo</small></figcaption></figure>
+      <figure><img loading="lazy" src="assets/img/por-dentro/tematico.jpg" width="800" height="1133" alt="Página do material: Dia temático: Natal"><figcaption>Dia temático: Natal<small>Bônus 1 · plano completo</small></figcaption></figure>
+      <figure><img loading="lazy" src="assets/img/por-dentro/placar.jpg" width="800" height="1133" alt="Página do material: Placar para imprimir"><figcaption>Placar para imprimir<small>Bônus 3 · plano completo</small></figcaption></figure>
+      <figure><img loading="lazy" src="assets/img/por-dentro/certificado.jpg" width="800" height="1133" alt="Página do material: Certificado"><figcaption>Certificado<small>Bônus 4 · plano completo</small></figcaption></figure>
+    </div>
+    <p class="hint">Arraste para o lado para ver mais páginas →</p>
+  </div>
+</section>
+
 <!-- COMO FUNCIONA -->
 <section style="background:var(--sun-soft)">
   <div class="wrap center">
@@ -461,25 +483,6 @@ footer a{color:var(--muted);margin:0 10px}
       <div class="b rv"><img loading="lazy" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3LoeWR58TbxEi3z2Wq9oiKIcI8V/842ee1a9-c5e0-4de3-b891-2bd9e9ba50fa.jpg" width="900" height="900" alt="Bônus Kit de Gincanas e Provas"><div class="t"><span class="tag">BÔNUS 3</span><h3>Kit de Gincanas e Provas</h3><p>30 provas por equipe, placar para imprimir e o roteiro da Grande Gincana de encerramento.</p></div></div>
       <div class="b rv"><img loading="lazy" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3LoeWR58TbxEi3z2Wq9oiKIcI8V/2f317448-c397-4b02-8c3a-7ed7886e8a2e.jpg" width="900" height="900" alt="Bônus certificados, crachás e convites editáveis"><div class="t"><span class="tag">BÔNUS 4</span><h3>Certificados, crachás e convites</h3><p>Para imprimir ou editar no PowerPoint e no Google Slides. Deixam a colônia com cara profissional e encantam os pais.</p></div></div>
     </div>
-  </div>
-</section>
-
-<!-- PARA QUEM -->
-<section class="inside" style="background:#fff">
-  <div class="wrap">
-    <div class="center">
-      <span class="eyebrow">Veja por dentro</span>
-      <h2 class="rv">Páginas reais do material que você vai receber</h2>
-    </div>
-    <div class="rail">
-      <figure><img loading="lazy" src="assets/img/por-dentro/cronograma.jpg" width="800" height="1133" alt="Página do material: Cronograma de 10 dias"><figcaption>Cronograma de 10 dias<small>Guia e Cronograma</small></figcaption></figure>
-      <figure><img loading="lazy" src="assets/img/por-dentro/ficha.jpg" width="800" height="1133" alt="Página do material: Ficha de atividade"><figcaption>Ficha de atividade<small>20 fichas com passo a passo</small></figcaption></figure>
-      <figure><img loading="lazy" src="assets/img/por-dentro/biblioteca.jpg" width="800" height="1133" alt="Página do material: Biblioteca de dinâmicas"><figcaption>Biblioteca de dinâmicas<small>318 dinâmicas · plano completo</small></figcaption></figure>
-      <figure><img loading="lazy" src="assets/img/por-dentro/tematico.jpg" width="800" height="1133" alt="Página do material: Dia temático: Natal"><figcaption>Dia temático: Natal<small>Bônus 1 · plano completo</small></figcaption></figure>
-      <figure><img loading="lazy" src="assets/img/por-dentro/placar.jpg" width="800" height="1133" alt="Página do material: Placar para imprimir"><figcaption>Placar para imprimir<small>Bônus 3 · plano completo</small></figcaption></figure>
-      <figure><img loading="lazy" src="assets/img/por-dentro/certificado.jpg" width="800" height="1133" alt="Página do material: Certificado"><figcaption>Certificado<small>Bônus 4 · plano completo</small></figcaption></figure>
-    </div>
-    <p class="hint">Arraste para o lado para ver mais páginas →</p>
   </div>
 </section>
 
