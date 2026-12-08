@@ -84,6 +84,8 @@ section{padding-block:76px}
 .sticker.s2 b{color:var(--cta-dark);font-size:1.4rem;display:block}
 .hero-cta{display:flex;flex-direction:column;align-items:flex-start}
 .hero-cta .trust{justify-content:flex-start}
+.hero-price{margin:0 0 10px;font-weight:700;color:var(--muted);font-size:1.02rem}.hero-price b{color:#13804f;font-size:1.25rem}
+.vol-cap{display:none}
 
 /* Faixa de números */
 .stats{background:var(--ink);color:#fff;padding:30px 0}
@@ -238,8 +240,12 @@ footer a{color:var(--muted);margin:0 10px}
   .hero-cta{align-items:center}.hero-cta .trust{justify-content:center}
   .hero-grid{gap:0}
   .hero-grid>div:first-child{display:contents}
-  .hero .pill{order:1;justify-self:center}.hero h1{order:2}.hero-img{order:3;max-width:300px;width:100%;margin:26px auto 30px}
-  .hero .lead{order:4}.hero .checks{order:5}.hero-cta{order:6}
+  .hero{padding-top:22px}.hero .pill{order:1;justify-self:center;margin-bottom:12px}.hero h1{order:2;margin-bottom:16px}.hero-cta{order:3}
+  .hero-img{order:4;max-width:440px;width:100%;margin:22px auto 18px}
+  .hero-img::before,.hero-img .sticker{display:none}
+  .hero-img img{aspect-ratio:auto;object-fit:contain;box-shadow:none;background:none;border-radius:0}
+  .vol-cap{display:block;text-align:center;font-size:.85rem;font-weight:700;color:var(--muted);margin-top:4px}
+  .hero .lead{order:5}.hero .checks{order:6;justify-self:center;text-align:left}
   .bonus{grid-template-columns:repeat(2,1fr)}
 }
 @media (max-width:760px){
@@ -281,13 +287,15 @@ footer a{color:var(--muted);margin:0 10px}
         <li>Materiais simples: cone, bexiga, papel, fita e água</li>
       </ul>
       <div class="hero-cta">
+        <p class="hero-price">A partir de <b>R$ 19,90</b> · pagamento único</p>
         <a class="btn" href="#oferta">Quero minha colônia pronta <span aria-hidden="true">→</span></a>
         <div class="trust"><span>⚡ Acesso na hora</span><span>🖨️ Para imprimir</span><span>🛡️ 7 dias de garantia</span></div>
       </div>
     </div>
     <div class="hero-img">
       <span class="sticker s1">10 dias<br>planejados ✨</span>
-      <img src="https://d2ol7oe51mr4n9.cloudfront.net/user_3LoeWR58TbxEi3z2Wq9oiKIcI8V/bd55397f-f0fa-4bb3-91ef-303672917aeb.jpg" width="1200" height="1500" alt="Kit Colônia de Férias Pronta impresso, com cronograma e fichas de atividades" fetchpriority="high">
+      <picture><source media="(max-width:900px)" srcset="assets/img/por-dentro/kit-volume.webp" width="900" height="607"><img src="https://d2ol7oe51mr4n9.cloudfront.net/user_3LoeWR58TbxEi3z2Wq9oiKIcI8V/bd55397f-f0fa-4bb3-91ef-303672917aeb.jpg" width="1200" height="1500" alt="Kit Colônia de Férias Pronta impresso, com cronograma e fichas de atividades" fetchpriority="high"></picture>
+      <p class="vol-cap">Páginas reais do material que você recebe</p>
       <span class="sticker s2">a partir de<b>R$ 19,90</b></span>
     </div>
   </div>
