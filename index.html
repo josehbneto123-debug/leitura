@@ -279,7 +279,7 @@ footer a{color:var(--muted);margin:0 10px}
 </head>
 <body>
 
-<div class="topbar urg" id="topUrg" hidden>🔥 <b>R$ 27</b> acaba em <span class="cd js-cdc">--</span> · depois R$ 47</div>
+<div class="topbar urg" id="topUrg" hidden>O valor de <b>R$ 27</b> acaba <span class="js-dias">em poucos dias</span>. Depois o valor sobe para <b>R$ 47</b>.</div>
 <div class="topbar" id="topNormal">☀️ Especial férias de verão 2026/2027 · <b>Acesso imediato</b> no seu e-mail</div>
 
 <!-- HERO -->
@@ -622,7 +622,7 @@ footer a{color:var(--muted);margin:0 10px}
     if(!(r>0)){document.body.classList.remove("on");top.hidden=true;norm.hidden=false;clearInterval(iv);return}
     var s=Math.floor(r/1000),d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60);s=s%60;
     setAll(".js-cd",(d>0?d+(d>1?" dias ":" dia "):"")+p(h)+":"+p(m)+":"+p(s));
-    setAll(".js-cdc",(d>0?d+"d ":"")+p(h)+":"+p(m)+":"+p(s))}
+    setAll(".js-dias",d>1?"em "+d+" dias":d===1?"em 1 dia":"hoje")}
   var iv;
   if(fim>Date.now()){document.body.classList.add("on");top.hidden=false;norm.hidden=true;tick();iv=setInterval(tick,1000)}
 })();
