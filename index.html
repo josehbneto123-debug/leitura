@@ -279,7 +279,7 @@ footer a{color:var(--muted);margin:0 10px}
 </head>
 <body>
 
-<div class="topbar urg" id="topUrg" hidden>⏰ As férias estão chegando: as colônias de janeiro começam em <span class="cd js-cd">--</span></div>
+<div class="topbar urg" id="topUrg" hidden>🔥 O preço de lançamento de <b>R$ 27</b> acaba em <span class="cd js-cd">--</span> Depois sobe para <b>R$ 47</b>.</div>
 <div class="topbar" id="topNormal">☀️ Especial férias de verão 2026/2027 · <b>Acesso imediato</b> no seu e-mail</div>
 
 <!-- HERO -->
@@ -296,7 +296,7 @@ footer a{color:var(--muted);margin:0 10px}
       </ul>
       <div class="hero-cta">
         <p class="hero-price">A partir de <b>R$ 19,90</b> · pagamento único</p>
-        <p class="hero-prazo">⏰ As colônias começam em janeiro. Garanta hoje e tenha tempo de imprimir e planejar.</p>
+        <p class="hero-prazo">⏳ Completo por R$ 27 só por mais <span class="js-dias">alguns dias</span>. Depois sobe para <span class="js-preco-depois">R$ 47</span>.</p>
         <a class="btn" href="#oferta">Quero minha colônia pronta <span aria-hidden="true">→</span></a>
         <div class="trust"><span>⚡ Acesso na hora</span><span>🖨️ Para imprimir</span><span>🛡️ 7 dias de garantia</span></div>
       </div>
@@ -554,7 +554,7 @@ footer a{color:var(--muted);margin:0 10px}
           <li>Bônus 4: Certificados, crachás e convites editáveis</li>
         </ul>
         <div class="price"><div class="big"><small>R$</small>27</div><span class="note">pagamento único, em até 3x no cartão</span><span class="day">≈ R$ 2,70 por dia de colônia</span><span class="note" style="display:block;margin-top:6px"><b>Só R$ 7,10 a mais</b> que o Básico, com a biblioteca e os 4 bônus</span></div>
-        <div class="prazo">⏰ As colônias de janeiro começam em:<br><span class="cd js-cd">--</span><br><small style="font-weight:700">Quem compra hoje recebe na hora e tem tempo de imprimir, comprar o material e treinar os monitores. Não deixe para a última semana.</small></div>
+        <div class="prazo">🔥 O preço de lançamento de R$ 27 acaba em:<br><span class="cd js-cd">--</span><br>Depois sobe para <span class="js-preco-depois">R$ 47</span>.</div>
         <a class="btn" data-checkout href="https://ggcheckout.app/checkout/v5/eCI1hNpSbthzT0MtqDUd1f">Quero o Completo <span aria-hidden="true">→</span></a>
         <div class="pay"><span>💳 Cartão</span><span>⚡ Pix</span><span>🔒 Compra segura</span></div>
       </div>
@@ -610,18 +610,20 @@ footer a{color:var(--muted);margin:0 10px}
 <div class="sticky" id="sticky"><a class="btn" href="#oferta">Ver planos a partir de R$ 19,90 <span aria-hidden="true">→</span></a></div>
 
 <script>
-/* ---------- Contagem até o começo das colônias de janeiro ----------
-   Para mudar a data, edite só a linha PRAZO. Depois dela, os avisos somem sozinhos. */
+/* ---------- Preço de lançamento com prazo ----------
+   Para mudar o prazo ou o preço, edite só estas 2 linhas. A página mostra só os dias que faltam, sem a data. */
 (function(){
-  var PRAZO="2027-01-05T08:00:00-03:00";   // segunda, 05/01, 8h (horário de Brasília)
+  var PRAZO="2026-12-26T23:59:59-03:00",   // fim do preço de lançamento (horário de Brasília)
+      PRECO_DEPOIS="R$ 47";                // preço depois do prazo
   var fim=new Date(PRAZO).getTime(),top=document.getElementById("topUrg"),norm=document.getElementById("topNormal");
   function setAll(sel,t){document.querySelectorAll(sel).forEach(function(e){e.textContent=t})}
-  
+  setAll(".js-preco-depois",PRECO_DEPOIS);
   function p(n){return(n<10?"0":"")+n}
   function tick(){var r=fim-Date.now();
     if(!(r>0)){document.body.classList.remove("on");top.hidden=true;norm.hidden=false;clearInterval(iv);return}
     var s=Math.floor(r/1000),d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60);s=s%60;
-    setAll(".js-cd",(d>0?d+(d>1?" dias ":" dia "):"")+p(h)+":"+p(m)+":"+p(s))}
+    setAll(".js-cd",(d>0?d+(d>1?" dias ":" dia "):"")+p(h)+":"+p(m)+":"+p(s));
+    setAll(".js-dias",d>1?d+" dias":d===1?"1 dia":"algumas horas")}
   var iv;
   if(fim>Date.now()){document.body.classList.add("on");top.hidden=false;norm.hidden=true;tick();iv=setInterval(tick,1000)}
 })();
