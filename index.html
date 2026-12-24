@@ -77,10 +77,9 @@ section{padding-block:76px}
   radial-gradient(700px 420px at 0% 0%,var(--sun-soft) 0,transparent 65%),
   radial-gradient(700px 480px at 100% 10%,var(--sea-soft) 0,transparent 60%),var(--bg)}
 .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
-.pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border-radius:99px;padding:8px 16px;font-size:.86rem;font-weight:800;color:var(--coral-dark);box-shadow:var(--shadow);margin-bottom:20px}
-.hero h1 .pre{display:block;font-size:.5em;font-weight:700;color:var(--muted);margin-bottom:10px;letter-spacing:0}
-.hero .lead{margin-left:0;font-size:1.18rem}
-.checks{list-style:none;padding:0;margin:22px 0 26px;display:grid;gap:10px}
+.hero h1 .hl{white-space:nowrap;background:linear-gradient(transparent 58%,var(--sun) 58%,var(--sun) 84%,transparent 84%)}
+.hero .lead{margin:16px 0 26px;font-size:1.18rem;font-weight:700;text-wrap:balance}
+.checks{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:10px}
 .checks li{display:flex;gap:10px;align-items:flex-start;font-weight:700}
 .checks li::before{content:"✓";flex:none;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--sea);color:#fff;font-size:.8rem;font-weight:900;margin-top:2px}
 .hero-img{position:relative}
@@ -243,16 +242,15 @@ footer a{color:var(--muted);margin:0 10px}
 @media (max-width:900px){
   .hero-grid{grid-template-columns:1fr;gap:34px}
   .hero{text-align:center}
-  .hero .lead{margin-inline:auto}
   .checks{max-width:460px;margin-inline:auto;text-align:left}
   .hero-cta{align-items:center}.hero-cta .trust{justify-content:center}
   .hero-grid{gap:0}
   .hero-grid>div:first-child{display:contents}
-  .hero{padding-top:22px}.hero .pill{order:1;justify-self:center;margin-bottom:12px}.hero h1{order:2;margin-bottom:16px}.hero-cta{order:3}
-  .hero-img{order:4;max-width:480px;width:100%;margin:22px auto 26px}
+  .hero{padding-top:22px}.hero h1{order:1;font-size:clamp(1.6rem,8.6vw,3.2rem)}.hero .lead{order:2;margin:10px auto 0;font-size:1.08rem;line-height:1.4}.hero-cta{order:4}
+  .hero-img{order:3;max-width:480px;width:100%;margin:18px auto 22px}
   .hero-img::before,.hero-img .sticker{display:none}
   .hero-img img{aspect-ratio:auto;object-fit:contain;box-shadow:0 18px 40px -18px rgba(29,42,58,.4);background:none;border-radius:12px}
-  .hero .lead{order:5}.hero .checks{order:6;justify-self:center;text-align:left}
+  .hero .checks{order:5;justify-self:center;text-align:left}
   .bonus{grid-template-columns:repeat(2,1fr)}
 }
 @media (max-width:760px){
@@ -265,6 +263,8 @@ footer a{color:var(--muted);margin:0 10px}
   .sticky{display:block}
   .sticker.s2{left:-6px}
 }
+
+@media (max-width:380px){.hero-cta .btn{padding-inline:14px;font-size:1.02rem}}
 
 /* Veja por dentro */
 .inside{overflow:hidden}
@@ -285,19 +285,18 @@ footer a{color:var(--muted);margin:0 10px}
 <header class="hero">
   <div class="wrap hero-grid">
     <div>
-      <div class="pill">🎯 Para quem organiza colônia de férias</div>
-      <h1><span class="pre">Ficou responsável pela colônia e não sabe por onde começar?</span>Receba a sua colônia de férias <span class="hl">pronta</span>, do 1º ao 10º dia.</h1>
-      <p class="lead">Cronograma fechado, ficha de cada atividade com passo a passo e lista de materiais, e, no plano completo, <b>+300 dinâmicas separadas por idade</b>. Você imprime e aplica. Sem improviso e sem passar a noite no Pinterest.</p>
-      <ul class="checks">
-        <li>10 dias de programação montada, manhã e tarde</li>
-        <li>Funciona com crianças de 3 a 12 anos, no mesmo grupo</li>
-        <li>Materiais simples: cone, bexiga, papel, fita e água</li>
-      </ul>
+      <h1>10 dias de atividades para <span class="hl">colônia de férias</span>, prontos para imprimir e aplicar</h1>
+      <p class="lead">Com passo a passo e lista de materiais de cada atividade, manhã e tarde</p>
       <div class="hero-cta">
         <p class="hero-price">A partir de <b>R$ 19,90</b> · pagamento único</p>
         <a class="btn" href="#oferta">Quero minha colônia pronta <span aria-hidden="true">→</span></a>
-        <div class="trust"><span>⚡ Acesso na hora</span><span>🖨️ Para imprimir</span><span>🛡️ 7 dias de garantia</span></div>
+        <div class="trust"><span>⚡ Acesso na hora</span><span>🛡️ 7 dias de garantia</span></div>
       </div>
+      <ul class="checks">
+        <li>Crianças de 3 a 12 anos, com adaptação por idade</li>
+        <li>Materiais simples: cone, bexiga, papel, fita e água</li>
+        <li>Serve para escola, igreja, condomínio ou por conta própria</li>
+      </ul>
     </div>
     <div class="hero-img">
       <picture><source media="(max-width:900px)" srcset="assets/img/kit-hero-3d.webp?v=2" width="900" height="1125"><img src="assets/img/kit-hero-3d-1200.webp?v=2" width="1200" height="1500" alt="Kit Colônia de Férias Pronta: cronograma, fichas de atividade, biblioteca de dinâmicas e 4 bônus" fetchpriority="high"></picture>
@@ -308,8 +307,8 @@ footer a{color:var(--muted);margin:0 10px}
 <div class="stats">
   <div class="wrap">
     <div><b>10</b><span>dias montados</span></div>
-    <div><b>+300</b><span>dinâmicas por idade</span></div>
-    <div><b>4</b><span>kits bônus</span></div>
+    <div><b>+300</b><span>dinâmicas por idade, no Completo</span></div>
+    <div><b>4</b><span>kits bônus, no Completo</span></div>
     <div><b>0</b><span>improviso</span></div>
   </div>
 </div>
@@ -647,8 +646,8 @@ footer a{color:var(--muted);margin:0 10px}
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
     els.forEach(function(el){io.observe(el)});
   } else els.forEach(function(el){el.classList.add("in")});
-  var st=document.getElementById("sticky"),hero=document.querySelector(".hero"),of=document.getElementById("oferta");
-  function chk(){var y=window.scrollY,h=hero.offsetHeight,o=of.getBoundingClientRect();st.classList.toggle("show",y>h&&!(o.top<window.innerHeight&&o.bottom>0))}
+  var st=document.getElementById("sticky"),heroBtn=document.querySelector(".hero-cta .btn"),of=document.getElementById("oferta");
+  function chk(){var b=heroBtn.getBoundingClientRect(),o=of.getBoundingClientRect(),vh=window.innerHeight;st.classList.toggle("show",!(b.top<vh&&b.bottom>0)&&!(o.top<vh&&o.bottom>0))}
   window.addEventListener("scroll",chk,{passive:true});chk();
   document.querySelectorAll('a[href="#oferta"]').forEach(function(a){a.addEventListener("click",function(){try{window.fbq&&fbq("trackCustom","VerPlanos")}catch(e){}})});
 })();
