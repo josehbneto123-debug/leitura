@@ -63,14 +63,7 @@ section{padding-block:76px}
 /* Topo */
 .topbar{background:var(--ink);color:#fff;text-align:center;font-weight:800;font-size:.86rem;padding:10px 16px}
 .topbar b{color:var(--sun)}
-.topbar.urg{position:sticky;top:0;z-index:60;background:linear-gradient(90deg,var(--coral-dark),var(--coral));line-height:1.35;padding:8px 10px}
-.topbar.urg b{color:#fff}
-.cd{display:inline-block;font-variant-numeric:tabular-nums;background:rgba(0,0,0,.22);border-radius:8px;padding:2px 8px;margin-left:4px;white-space:nowrap}
-.prazo{display:none;margin:14px 0 16px;background:var(--coral-soft);border:2px dashed var(--coral);border-radius:16px;padding:12px 14px;text-align:center;font-weight:800;font-size:.95rem;line-height:1.4;color:var(--coral-dark)}
-.prazo .cd{background:var(--coral-dark);color:#fff;font-size:1.05rem;margin:6px 0 0}
-.on .prazo{display:block}
-.hero-prazo{display:none;margin:-4px 0 10px;font-size:.9rem;font-weight:800;color:var(--coral-dark)}
-.on .hero-prazo{display:block}
+.prazo{margin:14px 0 16px;background:var(--coral-soft);border:2px dashed var(--coral);border-radius:16px;padding:12px 14px;text-align:center;font-weight:800;font-size:.95rem;line-height:1.4;color:var(--coral-dark)}
 
 /* Hero */
 .hero{padding-top:40px;padding-bottom:70px;background:
@@ -549,7 +542,7 @@ footer a{color:var(--muted);margin:0 10px}
           <li>Bônus 4: Certificados, crachás e convites editáveis</li>
         </ul>
         <div class="price"><div class="big"><small>R$</small>27</div><span class="note">pagamento único, em até 3x no cartão</span><span class="day">≈ R$ 2,70 por dia de colônia</span><span class="note" style="display:block;margin-top:6px"><b>Só R$ 7,10 a mais</b> que o Básico, com a biblioteca e os 4 bônus</span></div>
-        <div class="prazo">🔥 O preço de lançamento de R$ 27 acaba em:<br><span class="cd js-cd">--</span><br>Depois sobe para <span class="js-preco-depois">R$ 47</span>.</div>
+        <div class="prazo">🔥 Preço de lançamento: R$ 27</div>
         <a class="btn" data-checkout href="https://ggcheckout.app/checkout/v5/eCI1hNpSbthzT0MtqDUd1f">Quero o Completo <span aria-hidden="true">→</span></a>
         <div class="pay"><span>💳 Cartão</span><span>⚡ Pix</span><span>🔒 Compra segura</span></div>
       </div>
@@ -605,23 +598,6 @@ footer a{color:var(--muted);margin:0 10px}
 <div class="sticky" id="sticky"><a class="btn" href="#oferta">Ver planos a partir de R$ 19,90 <span aria-hidden="true">→</span></a></div>
 
 <script>
-/* ---------- Preço de lançamento com prazo ----------
-   Para mudar o prazo ou o preço, edite só estas 2 linhas. A página mostra só os dias que faltam, sem a data. */
-(function(){
-  var PRAZO="2026-12-26T23:59:59-03:00",   // fim do preço de lançamento (horário de Brasília)
-      PRECO_DEPOIS="R$ 47";                // preço depois do prazo
-  var fim=new Date(PRAZO).getTime();
-  function setAll(sel,t){document.querySelectorAll(sel).forEach(function(e){e.textContent=t})}
-  setAll(".js-preco-depois",PRECO_DEPOIS);
-  function p(n){return(n<10?"0":"")+n}
-  function tick(){var r=fim-Date.now();
-    if(!(r>0)){document.body.classList.remove("on");clearInterval(iv);return}
-    var s=Math.floor(r/1000),d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60);s=s%60;
-    setAll(".js-cd",(d>0?d+(d>1?" dias ":" dia "):"")+p(h)+":"+p(m)+":"+p(s));}
-  var iv;
-  if(fim>Date.now()){document.body.classList.add("on");tick();iv=setInterval(tick,1000)}
-})();
-
 /* ---------- Repasse de UTMs/clids para o checkout ---------- */
 (function(){
   var KEY="lp_tracking_params",
